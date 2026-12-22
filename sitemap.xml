@@ -77,4 +77,10 @@
         <changefreq>monthly</changefreq>
         <priority>0.3</priority>
     </url>
+    <url>
+        <loc>https://urealismo.ru/vhodnaya-gruppa/ChroniclesOfOurHorror/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
 </urlset>
