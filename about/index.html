@@ -11,6 +11,24 @@
     <link href="https://googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
     <style>
         body { background: #ffffff; color: #000000; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; margin: 0; min-height: 100vh; display: flex; flex-direction: column; -webkit-font-smoothing: antialiased; }
+        .top-nav {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            padding: 30px 40px;
+            gap: 25px;
+            box-sizing: border-box;
+            z-index: 10;
+            flex-wrap: wrap;
+        }
+        .nav-link {
+            font-size: 14px;
+            color: #888888;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s, font-weight 0.2s;
+            cursor: pointer;
+        }
         .top-header-block { display: flex; flex-direction: column; align-items: flex-start; padding: 30px 40px 10px 40px; width: 100%; box-sizing: border-box; }
         .breadcrumbs { font-size: 14px; color: #888888; font-weight: 500; margin-top: 10px; }
         .breadcrumbs a { color: #888888; text-decoration: none; transition: color 0.2s; }
@@ -33,6 +51,8 @@
         .back-btn { position: fixed; bottom: 10px; left: 10px; margin: 0; padding: 10px; color: #000000; text-decoration: none; font-size: 14px; font-weight: 500; opacity: 0.5; transition: opacity 0.2s ease; z-index: 20; background: rgba(255,255,255,0.9); border-radius: 4px; }
         .back-btn:hover { opacity: 1; }
         @media (max-width: 768px) {
+            .top-nav { justify-content: center; padding: 20px; gap: 15px; }
+            .nav-link { font-size: 13px; }
             .top-header-block { align-items: center; text-align: center; padding: 20px; }
             .breadcrumbs { text-align: center; font-size: 13px; }
             main { padding: 10px 20px 100px 20px; align-items: center; }
@@ -132,12 +152,12 @@
 </script>
 </head>
 <body>
+
     <div class="top-header-block">
         <h1 class="quake-title">О проекте</h1>
         <div class="breadcrumbs">
             <a href="../">Уютная Лавка Рыжкина</a> — <span class="current">О проекте</span>
         </div>
-    </div>
     <main>
         <div class="content-body">
             <p><strong>Уютная Лавка Рыжкина</strong> — это независимый авторский веб-проект созданный Мной!<br>
@@ -169,6 +189,9 @@
         </div>
         <a href="../" class="back-btn">← На Главную страницу</a>
     </main>
+    <div class="top-nav">
+        <a href="/privacy/" class="nav-link">Политика конфиденциальности</a>
+    </div>
     <script src="/cookie.js"></script>
 </body>
 </html>
