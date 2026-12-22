@@ -29,7 +29,6 @@
             0%, 100% { color: #ffffff; text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, -2px 2px 0 #000, -4px 4px 0 #000, -6px 6px 0 #000, -8px 8px 0 #000, -10px 10px 15px rgba(0,0,0,0.3); }
             50% { color: #e5e5e5; text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, -2px 2px 0 #000, -5px 5px 0 #333, -8px 8px 0 #111, -11px 11px 20px rgba(0,0,0,0.5); }
         }
-        /* МОНУМЕНТАЛЬНАЯ ДВУХКОЛОНОЧНАЯ СЕТКА В СТИЛЕ ГИДА МИШЛЕН */
         .michelin-grid { display: flex; gap: 40px; width: 100%; max-width: 1100px; margin-top: 50px; box-sizing: border-box; }
         .michelin-link { text-decoration: none; display: inline-block; flex: 1; width: 100%; }
         
@@ -41,7 +40,6 @@
         }
         .michelin-link:hover .michelin-card { transform: scale(1.02) skewX(-10deg); box-shadow: 0 0 0 4px #ffffff, 0 25px 50px rgba(0,0,0,0.15); }
         
-        /* Фирменный стиль эталонного текста внутри блоков */
         .card-title {
             font-family: 'Press Start 2P', monospace; font-size: 24px; line-height: 1.4; color: #ffffff; text-transform: uppercase; user-select: none; margin: 0 0 20px 0; text-align: center; transform: skewX(-10deg); letter-spacing: -1px; display: inline-block;
             text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, -2px 2px 0 #000, -3px 3px 0 #000, -4px 4px 0 #000, -5px 5px 0 #333, -6px 6px 0 #111, -7px 7px 10px rgba(0,0,0,0.5);
@@ -74,7 +72,6 @@
     </div>
     <main>
         <div class="michelin-grid">
-            <!-- КАТЕГОРИЯ: ЛИЧНЫЕ РЕЦЕПТЫ -->
             <a href="/vhodnaya-gruppa/kulinariya/lichnye-recepty/" class="michelin-link">
                 <div class="michelin-card">
                     <h2 class="card-title">Авторские Рецепты</h2>
@@ -82,11 +79,17 @@
                 </div>
             </a>
 
-            <!-- КАТЕГОРИЯ: ОБЗОРЫ -->
             <a href="/vhodnaya-gruppa/kulinariya/obzory/" class="michelin-link">
                 <div class="michelin-card">
                     <h2 class="card-title">Гид по ресторанам</h2>
                     <p class="card-desc">Субъективные обзоры на бары, кафе и рестораны Нижнего Новгорода, Москвы, Казани и других городов.</p>
+                </div>
+            </a>
+
+            <a href="/vhodnaya-gruppa/kulinariya/alkogol/" class="michelin-link">
+                <div class="michelin-card">
+                    <h2 class="card-title">Алкоголь</h2>
+                    <p class="card-desc">Про пиво, вино, крепкий алкоголь и коктейли.</p>
                 </div>
             </a>
         </div>
